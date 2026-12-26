@@ -95,3 +95,17 @@ button {
 .completed .task-title { text-decoration: line-through; color: #94a3b8; }
 
 .site-footer { text-align: center; color: #64748b; padding: 16px; }
+
+/* Tablet */
+@media (max-width: 768px) {
+  .task-form { grid-template-columns: 1fr 1fr; }
+  .field-title, .btn-add { grid-column: 1 / -1; }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .task-form { grid-template-columns: 1fr; }
+  .filters button { flex: 1; }
+  .task { flex-wrap: wrap; }
+  .task-actions { width: 100%; justify-content: flex-end; }
+}
